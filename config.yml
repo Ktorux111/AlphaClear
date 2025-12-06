@@ -1,0 +1,20 @@
+time: 600
+
+entities:
+  - minecraft:item
+  - minecraft:zombie
+  - minecraft:skeleton
+
+worlds:
+  - world
+  - world_nether
+  - world_the_end
+
+messages:
+  prefix: "§b[Авто-очистка]§f "
+  warn_180: "Очистка будет проведена через §e3 мин."
+  warn_60: "Очистка будет проведена через §e1 мин."
+  cleared: "Мир очищен от мусора! Удалено сущностей: §e%count% шт."
+  time_left: "До очистки осталось: §e%time% сек."
+  manual_clear: "Очистка выполнена вручную."
+  command_usage: "Использование: /ac <time|clear>"
